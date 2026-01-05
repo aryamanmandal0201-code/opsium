@@ -1,0 +1,73 @@
+{
+  "endpoints": [
+    {
+      "name": "Get Capacity Availability",
+      "method": "GET",
+      "path": "/api/v1/capacity/availability",
+      "description": "Real-time capacity availability for specific dates",
+      "parameters": {
+        "date": "YYYY-MM-DD",
+        "origin": "Airport code",
+        "destination": "Airport code"
+      },
+      "response": {
+        "available_capacity_lbs": "float",
+        "utilization_pct": "float",
+        "price_per_lb": "float",
+        "recommended_flight_ids": "list"
+      }
+    },
+    {
+      "name": "Get Dynamic Pricing",
+      "method": "GET",
+      "path": "/api/v1/pricing/dynamic",
+      "description": "Get current dynamic pricing rates",
+      "parameters": {
+        "customer_id": "string",
+        "shipment_date": "YYYY-MM-DD",
+        "weight_lbs": "float"
+      },
+      "response": {
+        "price_per_lb": "float",
+        "total_cost": "float",
+        "discount_available": "boolean",
+        "discount_pct": "float",
+        "tier": "string"
+      }
+    },
+    {
+      "name": "Book Shipment",
+      "method": "POST",
+      "path": "/api/v1/shipments/book",
+      "description": "Book shipment with optimized pricing",
+      "body": {
+        "customer_id": "string",
+        "shipment_date": "YYYY-MM-DD",
+        "weight_lbs": "float",
+        "origin": "string",
+        "destination": "string"
+      },
+      "response": {
+        "booking_id": "string",
+        "confirmed_price": "float",
+        "flight_id": "string",
+        "estimated_delivery": "YYYY-MM-DD"
+      }
+    },
+    {
+      "name": "Get Personalized Recommendations",
+      "method": "GET",
+      "path": "/api/v1/recommendations/customer",
+      "description": "Get personalized shipping recommendations",
+      "parameters": {
+        "customer_id": "string",
+        "forecast_days": "integer (default 30)"
+      },
+      "response": {
+        "best_shipping_dates": "list",
+        "potential_savings": "float",
+        "recommended_strategy": "string"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "real_time_capacity_monitor": {
+    "description": "Live view of available capacity on preferred routes",
+    "update_frequency": "Every 5 minutes",
+    "metrics": [
+      "Available capacity",
+      "Current utilization",
+      "Price trend"
+    ]
+  },
+  "price_alerts": {
+    "description": "Automated alerts when prices drop below threshold",
+    "trigger_conditions": [
+      "Price < $1.30/lb",
+      "Discount > 15%",
+      "Low utilization days"
+    ],
+    "notification_channels": [
+      "Email",
+      "SMS",
+      "Push notification",
+      "API webhook"
+    ]
+  },
+  "booking_optimizer": {
+    "description": "AI-powered booking date optimizer",
+    "features": [
+      "Show best dates for next 30 days",
+      "Calculate potential savings",
+      "Compare flexible vs fixed dates",
+      "Bulk booking optimization"
+    ]
+  },
+  "personalized_insights": {
+    "description": "Historical analysis and recommendations",
+    "insights": [
+      "Your typical shipping patterns",
+      "Days you overpaid vs optimal",
+      "Seasonal trends in your business",
+      "Competitor shipping patterns (anonymized)"
+    ]
+  },
+  "carbon_footprint_tracker": {
+    "description": "ESG reporting for sustainability-conscious customers",
+    "metrics": [
+      "CO2 emissions per shipment",
+      "Carbon-neutral shipping options",
+      "Comparison to industry average",
+      "Sustainability score"
+    ]
+  }
+}

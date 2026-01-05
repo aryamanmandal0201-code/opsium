@@ -1,0 +1,4 @@
+customer,total_shipments,total_weight_lbs,avg_price_per_lb,best_price_per_lb,worst_price_per_lb,potential_savings,recommendation
+Customer_A,30,618200,1.1360000000000001,1.0800000000000003,1.2000000000000002,74183.99999999993,"Ship during discount periods to save up to $74,184.00"
+Customer_B,30,450600,1.1360000000000001,1.0800000000000003,1.2000000000000002,54071.99999999995,"Ship during discount periods to save up to $54,072.00"
+Customer_C,30,672780,1.1360000000000001,1.0800000000000003,1.2000000000000002,80733.59999999992,"Ship during discount periods to save up to $80,733.60"
